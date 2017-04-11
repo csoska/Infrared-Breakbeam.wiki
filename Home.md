@@ -132,3 +132,8 @@ Because I was trying to simulate traffic flow on two roads, I engraved a sheet o
 With the whole thing, the raspberry pi and breadboard can easily stay out of the way of the surfaces if you want to try this test with actual toy cars. 
 
 ![Final](https://lh3.googleusercontent.com/3a7ic6pcnKsfGdMnuSx0EOFqAZissgbIeJ3pmTpcjfpIgARuP2IPmuoo9czJeckB0X7jGrZAjBpR5Fw=w1920-h887-rw)
+
+#Other Uses
+Because of the size and limited resource requirements, it is easy to imagine this system could be made portable. For example, these beams could be attached to stakes and stuck in the ground anywhere you want to measure traffic. They could easily be installed to measure bike/foot traffic. Please enjoy and make any modifications you would like. 
+
+
