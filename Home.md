@@ -120,7 +120,15 @@ if __name__ == "__main__":
     main()
     
 ```
+The important points to highlight in the beginning, are to import all of the necessary libraries. Additionally, the beam reading is very unreliable without the pull up resistor (GPIO.PUD_UP). Be sure to do this for both GPIO pin sets. The code essentially works by counting beam breaks and adding them to an accumulator variable. 
 
+The difficulty comes in tweeting and I found Tweepy the most easy to use for this. At the end of the script, the counts are compared. More cars means more traffic, so the script tweets the route that has lower numbers. If you're authentication credentials are at the start, you'll be fine to write the tweepy commands.
 
+# Installation
+Because I was trying to simulate traffic flow on two roads, I engraved a sheet of acrylic with road markers and glued the sensors to vertical pieces at the end. 
 
+![road](https://lh6.googleusercontent.com/H5NBOrRCFTY6AnYF7KlDIaqYzbdu6Hi01Ng0U6XJ708J5F64jGTDhSnxExbNzeqE73JCOnMP7aLVQrM=w1920-h887-rw)
 
+With the whole thing, the raspberry pi and breadboard can easily stay out of the way of the surfaces if you want to try this test with actual toy cars. 
+
+![Final](https://lh3.googleusercontent.com/3a7ic6pcnKsfGdMnuSx0EOFqAZissgbIeJ3pmTpcjfpIgARuP2IPmuoo9czJeckB0X7jGrZAjBpR5Fw=w1920-h887-rw)
