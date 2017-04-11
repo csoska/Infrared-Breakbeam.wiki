@@ -20,14 +20,14 @@ access_token        = 'xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx'
 access_token_secret = 'xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx'
 
 # Programming the Raspberry Pi
-`from threading import Thread, Event
+```from threading import Thread, Event
 import datetime
 import RPi.GPIO as GPIO
 import time
 import sys
 import tweepy, time
-auth = tweepy.OAuthHandler('6jj33wAEIhdQGLazNeWunjez8', 'dgNUJbzBEVfhr8ShGPeJRK4ecNlKXRKLtzx48y2agjynrBealh')
-auth.set_access_token('166842701-iV01OtWPDkjQybnZuEIf1GWp0vc5fI71lz7LOfB2', 'FC7DpSxVuU7uKN2E0BE8G0rrz4h4I6NtDanxI3VOMLHas')
+auth = tweepy.OAuthHandler('consumer_key', 'consumer_secret')
+auth.set_access_token('your_access_token_here', 'secret_access_token')
 api = tweepy.API(auth)
 GPIO.setmode(GPIO.BOARD)
 GPIO.setwarnings(False)
@@ -59,7 +59,7 @@ def route1():
         if counter1 == 20:
             event.set()
             return
-        #time.sleep(.005)
+        time.sleep(.005)
 
 def route2():
     global counter2
@@ -79,7 +79,7 @@ def route2():
         if counter2 == 3:
             event.set()
             return
-        #time.sleep(.005)
+        #t``ime.sleep(.005)
 
 def  main():
     while True:
@@ -119,7 +119,7 @@ def run():
 if __name__ == "__main__":
     main()
     
-`
+```
 
 
 
