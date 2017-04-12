@@ -125,15 +125,18 @@ The important points to highlight in the beginning, are to import all of the nec
 The difficulty comes in tweeting and I found Tweepy the most easy to use for this. At the end of the script, the counts are compared. More cars means more traffic, so the script tweets the route that has lower numbers. If you're authentication credentials are at the start, you'll be fine to write the tweepy commands.
 
 # Installation
-Because I was trying to simulate traffic flow on two roads, I engraved a sheet of acrylic with road markers and glued the sensors to vertical pieces at the end. 
+Because I was trying to simulate traffic flow on two roads, I engraved a sheet of acrylic with road markers and glued the sensors to vertical pieces at the end. This way, the systems could be tested with toy cars or some other object to break the beams and count the number of breaks.
 
-![road](https://lh6.googleusercontent.com/H5NBOrRCFTY6AnYF7KlDIaqYzbdu6Hi01Ng0U6XJ708J5F64jGTDhSnxExbNzeqE73JCOnMP7aLVQrM=w1920-h887-rw)
+![](https://lh3.googleusercontent.com/MUI5Rjsp6k0hGsoxl659ghKvYfGtIBEL6jnPhoiIbezGgNG1xeC6Hc6p6Jabr5tC1s8sJfX5qXFVJCc=w1920-h887-rw)
 
-With the whole thing, the raspberry pi and breadboard can easily stay out of the way of the surfaces if you want to try this test with actual toy cars. 
-
-![Final](https://lh3.googleusercontent.com/3a7ic6pcnKsfGdMnuSx0EOFqAZissgbIeJ3pmTpcjfpIgARuP2IPmuoo9czJeckB0X7jGrZAjBpR5Fw=w1920-h887-rw)
 
 #Other Uses
 Because of the size and limited resource requirements, it is easy to imagine this system could be made portable. For example, these beams could be attached to stakes and stuck in the ground anywhere you want to measure traffic. They could easily be installed to measure bike/foot traffic. Please enjoy and make any modifications you would like. 
+
+![](https://lh5.googleusercontent.com/YxqT2fC8QR2xY8f-j5asPMk7lel8J57KUXKwshtFs42sOeI8UlLg93XXcEQphk1i6RGSanZ_0G6Ax5A=w1920-h887-rw)
+
+
+
+
 
 
